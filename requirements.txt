@@ -1,0 +1,9 @@
+fastmcp
+oci
+python-dotenv
+slack
+dotenv
+slack_sdk
+slack_bolt
+asyncio
+mcp
